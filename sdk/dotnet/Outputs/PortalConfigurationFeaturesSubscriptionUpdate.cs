@@ -14,19 +14,19 @@ namespace Pulumi.Stripe.Outputs
     public sealed class PortalConfigurationFeaturesSubscriptionUpdate
     {
         /// <summary>
-        /// The types of subscription updates that are supported. When empty, subscriptions are not updateable.
+        /// List(String). The types of subscription updates that are supported. When empty, subscriptions are not updatable. Supported values are `price`, `quantity`, and `promotion_code`.
         /// </summary>
         public readonly ImmutableArray<string> DefaultAllowedUpdates;
         /// <summary>
-        /// Whether the feature is enabled.
+        /// Bool. Whether the feature is enabled.
         /// </summary>
         public readonly bool Enabled;
         /// <summary>
-        /// The list of products that support subscription updates.
+        /// List(Resource). The list of products that support subscription updates. See details Products.
         /// </summary>
         public readonly ImmutableArray<Outputs.PortalConfigurationFeaturesSubscriptionUpdateProduct> Products;
         /// <summary>
-        /// Determines how to handle prorations resulting from subscription updates
+        /// String. Whether to create prorations when canceling subscriptions. Possible values are `none` and `create_prorations`, which is only compatible with `mode=immediately`. No prorations are generated when canceling a subscription at the end of its natural billing period.
         /// </summary>
         public readonly string? ProrationBehavior;
 

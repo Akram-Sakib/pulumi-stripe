@@ -14,7 +14,7 @@ namespace Pulumi.Stripe.Outputs
     public sealed class PortalConfigurationFeaturesInvoiceHistory
     {
         /// <summary>
-        /// Whether the feature is enabled.
+        /// Bool. Whether the feature is enabled.
         /// </summary>
         public readonly bool Enabled;
 

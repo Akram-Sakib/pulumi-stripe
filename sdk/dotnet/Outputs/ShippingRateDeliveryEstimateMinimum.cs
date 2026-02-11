@@ -14,11 +14,11 @@ namespace Pulumi.Stripe.Outputs
     public sealed class ShippingRateDeliveryEstimateMinimum
     {
         /// <summary>
-        /// The lower bound of the estimated range. If empty, represents no lower bound.
+        /// String. A unit of time. Possible values `hour`, `day`, `business_day`, `week` and `month`.
         /// </summary>
         public readonly string Unit;
         /// <summary>
-        /// Must be greater than 0.
+        /// Int. Must be greater than 0.
         /// </summary>
         public readonly int Value;
 

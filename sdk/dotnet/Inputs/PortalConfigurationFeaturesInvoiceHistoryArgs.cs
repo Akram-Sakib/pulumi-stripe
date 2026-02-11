@@ -13,7 +13,7 @@ namespace Pulumi.Stripe.Inputs
     public sealed class PortalConfigurationFeaturesInvoiceHistoryArgs : global::Pulumi.ResourceArgs
     {
         /// <summary>
-        /// Whether the feature is enabled.
+        /// Bool. Whether the feature is enabled.
         /// </summary>
         [Input("enabled", required: true)]
         public Input<bool> Enabled { get; set; } = null!;

@@ -13,25 +13,25 @@ namespace Pulumi.Stripe.Inputs
     public sealed class PortalConfigurationFeaturesSubscriptionCancelGetArgs : global::Pulumi.ResourceArgs
     {
         /// <summary>
-        /// Whether the cancellation reasons will be collected in the portal and which options are exposed to the customer
+        /// List(Resource). Whether the cancellation reasons will be collected in the portal and which options are exposed to the customer. Details of this field is in Cancellation Reason.
         /// </summary>
         [Input("cancellationReason")]
         public Input<Inputs.PortalConfigurationFeaturesSubscriptionCancelCancellationReasonGetArgs>? CancellationReason { get; set; }
 
         /// <summary>
-        /// Whether the feature is enabled.
+        /// Bool. Whether the feature is enabled.
         /// </summary>
         [Input("enabled", required: true)]
         public Input<bool> Enabled { get; set; } = null!;
 
         /// <summary>
-        /// Whether to cancel subscriptions immediately or at the end of the billing period.
+        /// String. Whether to cancel subscriptions immediately or at the end of the billing period. Valid value is either `immediately` or `at_period_end`
         /// </summary>
         [Input("mode")]
         public Input<string>? Mode { get; set; }
 
         /// <summary>
-        /// Whether to create prorations when canceling subscriptions.
+        /// String. Whether to create prorations when canceling subscriptions. Possible values are `none` and `create_prorations`, which is only compatible with `mode=immediately`. No prorations are generated when canceling a subscription at the end of its natural billing period.
         /// </summary>
         [Input("prorationBehavior")]
         public Input<string>? ProrationBehavior { get; set; }

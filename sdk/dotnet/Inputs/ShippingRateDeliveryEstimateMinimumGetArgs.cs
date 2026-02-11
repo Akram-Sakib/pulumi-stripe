@@ -13,13 +13,13 @@ namespace Pulumi.Stripe.Inputs
     public sealed class ShippingRateDeliveryEstimateMinimumGetArgs : global::Pulumi.ResourceArgs
     {
         /// <summary>
-        /// The lower bound of the estimated range. If empty, represents no lower bound.
+        /// String. A unit of time. Possible values `hour`, `day`, `business_day`, `week` and `month`.
         /// </summary>
         [Input("unit", required: true)]
         public Input<string> Unit { get; set; } = null!;
 
         /// <summary>
-        /// Must be greater than 0.
+        /// Int. Must be greater than 0.
         /// </summary>
         [Input("value", required: true)]
         public Input<int> Value { get; set; } = null!;
